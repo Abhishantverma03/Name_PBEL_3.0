@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Student Support Chatbot</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-robot"></i>
+
+        <h2>Student AI</h2>
+
+    </div>
+
+    <button id="clearBtn">
+
+        <i class="fa-solid fa-trash"></i>
+
+        Clear Chat
+
+    </button>
+
+    <div class="menu">
+
+        <div class="item">
+
+            <i class="fa-solid fa-house"></i>
+
+            Home
+
+        </div>
+
+        <div class="item">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            Student Support
+
+        </div>
+
+        <div class="item">
+
+            <i class="fa-solid fa-book"></i>
+
+            Courses
+
+        </div>
+
+        <div class="item">
+
+            <i class="fa-solid fa-circle-question"></i>
+
+            Help
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="main">
+
+    <div class="header">
+
+        <div>
+
+            <h1>
+
+                AI Student Support Chatbot
+
+            </h1>
+
+            <p>
+
+                Powered by Google Gemini
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div id="chat-box">
+
+        <div class="message bot">
+
+            <div class="avatar">
+
+                🤖
+
+            </div>
+
+            <div class="bubble">
+
+                <h3>
+
+                    Welcome 👋
+
+                </h3>
+
+                <p>
+
+                    I am your AI Student Assistant.
+
+                </p>
+
+                <p>
+
+                    Ask me anything related to:
+
+                </p>
+
+                <ul>
+
+                    <li>Admissions</li>
+
+                    <li>Examinations</li>
+
+                    <li>Assignments</li>
+
+                    <li>Programming</li>
+
+                    <li>AI & Machine Learning</li>
+
+                    <li>Cyber Security</li>
+
+                    <li>Career Guidance</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="typing">
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+
+            id="user-input"
+
+            type="text"
+
+            placeholder="Ask your question here...">
+
+        <button id="send-btn">
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
